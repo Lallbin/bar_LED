@@ -99,7 +99,7 @@ void loop() {
       }
       // LIGHTNESS mode
       else if (mode == 2){
-        brightness = int(knobState*255 / 1023);
+        brightness = pow(float(knobState) / 1023, 2.2) * 255;
       }
 
       lastLampTime = millis();
